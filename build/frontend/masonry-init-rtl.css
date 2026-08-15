@@ -1,0 +1,1 @@
+.blockshifter-masonry{display:grid!important;grid-auto-flow:dense;grid-auto-rows:auto;grid-template-columns:repeat(2,1fr)}@media (min-width:600px){.blockshifter-masonry{grid-template-columns:repeat(var( --blockshifter-masonry-columns,3 ),1fr)}}.blockshifter-masonry.is-masonry-packed{grid-auto-rows:1px}.blockshifter-masonry>*{width:auto!important}
